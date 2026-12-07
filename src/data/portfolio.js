@@ -1,3 +1,4 @@
+const asset = (path) => `${import.meta.env.BASE_URL}${String(path).replace(/^\/+/, '')}`;
 import {
   Code2,
   Cpu,
@@ -33,9 +34,9 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/rahul-k-333/',
   github: 'https://github.com/Rahul-k-333',
   // Put your resume PDF inside /public and keep this path in sync.
-  resumeUrl: '/resume.pdf',
+  resumeUrl: asset('resume.pdf'),
   // Optional: place a photo at /public/profile.jpg and set to '/profile.jpg'.
-  profileImage: '/profile.jpeg',
+  profileImage: asset('profile.jpeg'),
   availability: 'Open to Opportunities',
 };
 
@@ -203,7 +204,7 @@ export const projects = [
     repo: 'https://github.com/Rahul-k-333/wellbeing-at-work',
     // TODO: add a live demo URL only if one actually exists
     live: 'https://wellbeing-at-work-app.vercel.app',
-    image: '/projects/wellbeing-at-work.png',
+    image: asset('projects/wellbeing-at-work.png'),
   },
   {
     id: 'pureskin',
@@ -225,7 +226,7 @@ export const projects = [
     // TODO: replace with the exact repository URL
     repo: 'https://github.com/Rahul-k-333/PureSkin-A-Deep-Learning-Based-Facial-Skin-Analysis-and-Personalized-Product-Recommendation-System',
     live: 'https://pureskin-a-deep-learning-based-facial.onrender.com',
-    image: '/projects/pureskin.png',
+    image: asset('projects/pureskin.png'),  
   },
   {
     id: 'tic-tac-toe',
@@ -245,7 +246,7 @@ export const projects = [
     // TODO: replace with the exact repository URL
     repo: 'https://github.com/Rahul-k-333/TIC_TAC_TOE_APP',
     live: '',
-    image: '/projects/tic-tac-toe.png',
+    image: asset('projects/tic-tac-toe.png'), 
   },
 ];
 
@@ -262,7 +263,7 @@ export const certifications = [
     issuer: 'Wipro TalentNext',
     date: '',
     driveUrl: 'https://drive.google.com/file/d/1VBAluxAZqWr4q8lEUYVfujAlOhB5MWnS/view?usp=drive_link',
-    image: '/certificates/wipro-db.webp',
+    image: asset('certificates/wipro-db.webp'),
     accent: 'from-blue-500/25 to-cyan-500/10',
   },
   {
@@ -271,7 +272,7 @@ export const certifications = [
     issuer: 'Oracle',
     date: '',
     driveUrl: 'https://drive.google.com/file/d/1nfo7oRxxQWZ3D-fpkg4RuS3aHu6tLtWF/view?usp=drive_link',
-    image: '/certificates/oracle-ai.webp',
+    image: asset('certificates/oracle-ai.webp'),
     accent: 'from-red-500/25 to-orange-500/10',
   },
   {
@@ -280,7 +281,7 @@ export const certifications = [
     issuer: 'Infosys Springboard',
     date: '',
     driveUrl: 'https://drive.google.com/file/d/1Zt9coSMKwRMKgxWa54gE_p0d9K2nX3UB/view?usp=drive_link',
-    image: '/certificates/infosys-web.webp',
+    image: asset('certificates/infosys-web.webp'),
     accent: 'from-emerald-500/25 to-teal-500/10',
   },
   {
@@ -289,7 +290,7 @@ export const certifications = [
     issuer: 'NPTEL',
     date: '',
     driveUrl: 'https://drive.google.com/file/d/1nmEH3M3qb28i2Wvg3M0Bq2HUmpIJd7KL/view?usp=drive_link',
-    image: '/certificates/nptel-python.webp',
+    image: asset('certificates/nptel-python.webp'),
     accent: 'from-violet-500/25 to-fuchsia-500/10',
   },
 
@@ -300,7 +301,7 @@ export const certifications = [
     issuer: 'IBM SkillsBuild',
     date: 'Feb 2025',
     driveUrl: 'https://drive.google.com/file/d/1QOxthS3CyUNUd-fXClw0OxYuQMhwpU5i/view?usp=drive_link',
-    image: '/certificates/ibm-ai-fundamentals.webp',
+    image: asset('certificates/ibm-ai-fundamentals.webp'),
     accent: 'from-indigo-500/25 to-blue-500/10',
   },
   {
@@ -309,7 +310,7 @@ export const certifications = [
     issuer: 'Infosys Springboard',
     date: 'Feb 2025',
     driveUrl: 'https://drive.google.com/file/d/1lA1mB14XPK9mbv-s6XsT-k-ALXNG2R5c/view?usp=drive_link',
-    image: '/certificates/infosys-bootstrap.webp',
+    image: asset('certificates/infosys-bootstrap.webp'),
     accent: 'from-sky-500/25 to-cyan-500/10',
   },
   {
@@ -318,7 +319,7 @@ export const certifications = [
     issuer: '8Queens Software Technologies',
     date: 'Feb 2026',
     driveUrl: 'https://drive.google.com/file/d/1yhHSTss3exFhewkSpMLaIjMEhvrjSkrt/view?usp=drive_link',
-    image: '/certificates/8queens-flutter.webp',
+    image: asset('certificates/8queens-flutter.webp'),
     accent: 'from-teal-500/25 to-emerald-500/10',
   },
   {
@@ -327,7 +328,7 @@ export const certifications = [
     issuer: 'NPTEL (IIT Kharagpur)',
     date: 'Aug - Oct 2024',
     driveUrl: 'https://drive.google.com/file/d/1l9Abi-CMhi6uDuzbjA5_yohUmCH0LW7F/view?usp=drive_link',
-    image: '/certificates/nptel-google-cloud.webp',
+    image: asset('certificates/nptel-google-cloud.webp'),
     accent: 'from-amber-500/25 to-yellow-500/10',
   },
   {
@@ -336,7 +337,7 @@ export const certifications = [
     issuer: 'NPTEL (IIT Mandi)',
     date: 'Aug - Sep 2025',
     driveUrl: 'https://drive.google.com/file/d/1nBkiM_33FuKUC0u-QitQRSq5MIQrv9xj/view?usp=drive_link',
-    image: '/certificates/nptel-mobile-vr.webp',
+    image: asset('certificates/nptel-mobile-vr.webp'),
     accent: 'from-rose-500/25 to-pink-500/10',
   },
 ];
